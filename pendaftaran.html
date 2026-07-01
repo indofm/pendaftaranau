@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendaftaran — Akademi Angkatan Udara Roblox</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" type="image/png" href="assets/logo-aau.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading-screen">
+  <div class="loader-content">
+    <div class="loader-badge">
+      <svg viewBox="0 0 100 100" class="loader-ring">
+        <circle cx="50" cy="50" r="44" class="ring-track"></circle>
+        <circle cx="50" cy="50" r="44" class="ring-sweep"></circle>
+      </svg>
+      <img src="assets/logo-aau.png" alt="" class="loader-logo" onerror="this.style.display='none'">
+    </div>
+    <p class="loader-text">MEMUAT SISTEM<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+  </div>
+</div>
+<div class="hud-grid" aria-hidden="true"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="pendaftaran.html" class="nav-auth"><i class="fa-solid fa-user-shield"></i> <span>Daftar / Login</span></a>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logo-aau.png" alt="Logo AAU" class="nav-logo-img" onerror="this.style.display='none'">
+      <span>AAU <strong>ROBLOX</strong></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Beranda</a>
+      <a href="tentang.html" class="nav-link">Tentang</a>
+      <a href="persyaratan.html" class="nav-link">Persyaratan</a>
+      <a href="pendaftaran.html" class="nav-link active">Pendaftaran</a>
+      <a href="galeri.html" class="nav-link">Galerry AURI Dirgantara</a>
+      <a href="satuan-kerja.html" class="nav-link">Satuan Kerja</a>
+      <a href="faq.html" class="nav-link">FAQ</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-scanline"></div>
+  <div class="page-hero-content fade-up">
+    <span class="section-eyebrow">Formulir Resmi</span>
+    <h1 class="page-hero-title">Pendaftaran Taruna</h1>
+    <p>Lengkapi data dengan benar dan jujur. Staff kami akan meninjau setiap formulir.</p>
+  </div>
+</div>
+
+<main class="section">
+  <div class="container">
+    <form class="glass-card reg-form" id="regForm" action="https://formsubmit.co/stokwildanstore98@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Pendaftaran Taruna Baru - AAU Roblox">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="sukses.html">
+      <input type="text" name="_honey" style="display:none">
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="namaLengkap">Nama Lengkap</label>
+          <input type="text" id="namaLengkap" name="Nama Lengkap" placeholder="cth. Andika Pratama" required>
+        </div>
+        <div class="form-group">
+          <label for="umur">Umur</label>
+          <input type="number" id="umur" name="Umur" min="1" max="100" placeholder="cth. 17" required>
+        </div>
+        <div class="form-group">
+          <label for="usernameRoblox">Username Roblox</label>
+          <input type="text" id="usernameRoblox" name="Username Roblox" placeholder="cth. AndikaP_RBX" required>
+        </div>
+        <div class="form-group">
+          <label for="userIdRoblox">User ID Roblox <span class="optional">(Opsional)</span></label>
+          <input type="text" id="userIdRoblox" name="User ID Roblox" placeholder="cth. 123456789">
+        </div>
+        <div class="form-group">
+          <label for="usernameDiscord">Username Discord</label>
+          <input type="text" id="usernameDiscord" name="Username Discord" placeholder="cth. andika_p" required>
+        </div>
+        <div class="form-group">
+          <label for="idDiscord">ID Discord</label>
+          <input type="text" id="idDiscord" name="ID Discord" placeholder="cth. 482910223456789" required>
+        </div>
+        <div class="form-group">
+          <label for="lamaBermain">Lama Bermain Roblox</label>
+          <input type="text" id="lamaBermain" name="Lama Bermain Roblox" placeholder="cth. 3 Tahun" required>
+        </div>
+        <div class="form-group">
+          <label for="jamAktif">Jam Aktif Bermain</label>
+          <input type="text" id="jamAktif" name="Jam Aktif Bermain" placeholder="cth. 19.00 - 22.00 WIB" required>
+        </div>
+        <div class="form-group form-group-full">
+          <label>Pernah Bergabung di Militer Roblox?</label>
+          <div class="radio-row">
+            <label class="radio-pill">
+              <input type="radio" name="Pernah Bergabung di Militer Roblox" value="Ya" required>
+              <span>Ya</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="Pernah Bergabung di Militer Roblox" value="Tidak" required>
+              <span>Tidak</span>
+            </label>
+          </div>
+        </div>
+        <div class="form-group form-group-full" id="pernahDetailGroup">
+          <label for="pernahDetail">Jika Ya, Sebutkan</label>
+          <input type="text" id="pernahDetail" name="Detail Militer Sebelumnya" placeholder="cth. Akademi Militer XYZ">
+        </div>
+        <div class="form-group form-group-full">
+          <label for="alasanGabung">Mengapa Ingin Bergabung?</label>
+          <textarea id="alasanGabung" name="Alasan Bergabung" rows="4" placeholder="Ceritakan motivasi Anda..." required></textarea>
+        </div>
+        <div class="form-group form-group-full">
+          <label for="kontribusi">Apa Kontribusi yang Dapat Anda Berikan?</label>
+          <textarea id="kontribusi" name="Kontribusi" rows="4" placeholder="Jelaskan kontribusi yang dapat Anda berikan..." required></textarea>
+        </div>
+        <div class="form-group form-group-full checkbox-group">
+          <label class="checkbox-row">
+            <input type="checkbox" id="pernyataan" name="Pernyataan" value="Disetujui" required>
+            <span class="checkbox-box"><i class="fa-solid fa-check"></i></span>
+            <span class="checkbox-text">
+              Saya menyatakan seluruh data yang saya isi benar dan siap mematuhi seluruh
+              peraturan Akademi Angkatan Udara Roblox.
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-submit">
+        <i class="fa-solid fa-paper-plane"></i> Kirim Pendaftaran
+      </button>
+      <p class="form-note">
+        <i class="fa-solid fa-circle-info"></i>
+        Data dikirim langsung ke staff Akademi Angkatan Udara Roblox melalui email resmi.
+      </p>
+    </form>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo-aau.png" alt="" class="footer-logo-img" onerror="this.style.display='none'">
+      <span>AAU <strong>ROBLOX</strong></span>
+    </div>
+    <p class="footer-copy">&copy; 2026 Akademi Angkatan Udara Roblox. All Rights Reserved.</p>
+    <div class="footer-social">
+      <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+      <a href="#" aria-label="Roblox"><i class="fa-brands fa-roblox"></i></a>
+    </div>
+  </div>
+</footer>
+<button id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>

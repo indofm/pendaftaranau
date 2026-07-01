@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda — Akademi Angkatan Udara Roblox</title>
+<meta name="description" content="Portal resmi pendaftaran calon Taruna Akademi Angkatan Udara Roblox.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" type="image/png" href="assets/logo-aau.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen">
+  <div class="loader-content">
+    <div class="loader-badge">
+      <svg viewBox="0 0 100 100" class="loader-ring">
+        <circle cx="50" cy="50" r="44" class="ring-track"></circle>
+        <circle cx="50" cy="50" r="44" class="ring-sweep"></circle>
+      </svg>
+      <img src="assets/logo-aau.png" alt="" class="loader-logo" onerror="this.style.display='none';document.querySelector('.loader-icon-fb').style.display='flex'">
+      <span class="loader-icon-fb" style="display:none;align-items:center;justify-content:center;"><i class="fa-solid fa-jet-fighter-up"></i></span>
+    </div>
+    <p class="loader-text">MEMUAT SISTEM<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+  </div>
+</div>
+
+<div class="hud-grid" aria-hidden="true"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="pendaftaran.html" class="nav-auth">
+      <i class="fa-solid fa-user-shield"></i> <span>Daftar / Login</span>
+    </a>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logo-aau.png" alt="Logo AAU" class="nav-logo-img" onerror="this.style.display='none'">
+      <span>AAU <strong>ROBLOX</strong></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link active">Beranda</a>
+      <a href="tentang.html" class="nav-link">Tentang</a>
+      <a href="persyaratan.html" class="nav-link">Persyaratan</a>
+      <a href="pendaftaran.html" class="nav-link">Pendaftaran</a>
+      <a href="galeri.html" class="nav-link">Galerry AURI Dirgantara</a>
+      <a href="satuan-kerja.html" class="nav-link">Satuan Kerja</a>
+      <a href="faq.html" class="nav-link">FAQ</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?q=80&w=2070&auto=format&fit=crop" alt="" class="hero-bg-img">
+    <div class="hero-overlay"></div>
+    <div class="hero-scanline"></div>
+  </div>
+  <div class="hero-content fade-up">
+    <img src="assets/logo-aau.png" alt="Logo Akademi Angkatan Udara" class="hero-logo" onerror="this.style.display='none'">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-line"></span>
+      <span>PORTAL RESMI &mdash; PENDIDIKAN &amp; PEMBINAAN TARUNA</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h1 class="hero-title">AKADEMI ANGKATAN<br>UDARA <span class="text-accent">ROBLOX</span></h1>
+    <p class="hero-subtitle">
+      Portal resmi pendaftaran calon Taruna Akademi Angkatan Udara Roblox.
+      Wujudkan disiplin, kehormatan, dan jiwa korsa di angkasa virtual.
+    </p>
+    <div class="hero-actions">
+      <a href="pendaftaran.html" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Daftar Sekarang</a>
+      <a href="tentang.html" class="btn btn-outline"><i class="fa-solid fa-shield-halved"></i> Tentang Akademi</a>
+    </div>
+  </div>
+  <a href="tentang.html" class="scroll-cue" aria-label="Ke halaman tentang"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- QUICK LINKS GRID -->
+<section class="section section-quicklinks">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="section-eyebrow">Navigasi Cepat</span>
+      <h2 class="section-title">Jelajahi Akademi</h2>
+      <div class="title-rule"></div>
+    </div>
+    <div class="quicklinks-grid">
+      <a href="tentang.html" class="glass-card ql-card fade-up">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Tentang</h3>
+        <p>Profil, visi, misi, dan sejarah Akademi Angkatan Udara Roblox.</p>
+        <span class="ql-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="persyaratan.html" class="glass-card ql-card fade-up">
+        <i class="fa-solid fa-list-check"></i>
+        <h3>Persyaratan</h3>
+        <p>Ketentuan dan syarat yang harus dipenuhi calon Taruna.</p>
+        <span class="ql-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="pendaftaran.html" class="glass-card ql-card fade-up">
+        <i class="fa-solid fa-paper-plane"></i>
+        <h3>Pendaftaran</h3>
+        <p>Formulir resmi pendaftaran calon Taruna AAU Roblox.</p>
+        <span class="ql-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="galeri.html" class="glass-card ql-card fade-up">
+        <i class="fa-solid fa-images"></i>
+        <h3>Galerry AURI</h3>
+        <p>Dokumentasi dan galeri kegiatan Angkatan Udara RI Dirgantara.</p>
+        <span class="ql-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="satuan-kerja.html" class="glass-card ql-card fade-up">
+        <i class="fa-solid fa-sitemap"></i>
+        <h3>Satuan Kerja</h3>
+        <p>Struktur satuan kerja dan organisasi di dalam akademi.</p>
+        <span class="ql-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+      <a href="faq.html" class="glass-card ql-card fade-up">
+        <i class="fa-solid fa-circle-question"></i>
+        <h3>FAQ</h3>
+        <p>Pertanyaan yang sering diajukan seputar akademi dan pendaftaran.</p>
+        <span class="ql-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo-aau.png" alt="" class="footer-logo-img" onerror="this.style.display='none'">
+      <span>AAU <strong>ROBLOX</strong></span>
+    </div>
+    <p class="footer-copy">&copy; 2026 Akademi Angkatan Udara Roblox. All Rights Reserved.</p>
+    <div class="footer-social">
+      <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+      <a href="#" aria-label="Roblox"><i class="fa-brands fa-roblox"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>
